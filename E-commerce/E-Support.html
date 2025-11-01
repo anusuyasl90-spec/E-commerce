@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Support Page</title>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+       body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #fff;
+  color: #222;
+}
+
+/* Header */
+.header {
+  background: #00C9FF;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 56px;
+  color: #000;
+}
+
+.logo span {
+  color: #0044cc;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 25px;
+  padding: 5px 15px;
+}
+
+.search-bar input {
+  border: none;
+  outline: black;
+  padding: 10px;
+  width:500px;
+}
+
+.search-bar button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.header-icons {
+    font-size: 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.profile {
+  width: 35px;
+  height: 35px;
+  background: url('image user profile 1.png') center/cover no-repeat;
+  border-radius: 50%;
+}
+
+/* Navbar */
+.navbar {
+  background: white;
+  text-align: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.navbar a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+}
+
+.navbar a.active {
+  color: #0099cc;
+}
+
+/* Support Header */
+.support-header {
+  background: #E6F9FF;
+  text-align: center;
+  padding: 20px;
+  font-weight: bold;
+  font-size: 30px;
+}
+
+.support-header span {
+  font-weight: 700;
+}
+
+/* Chat Button */
+.chat-section {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.chat-btn {
+  background: #C7F2FF;
+  border: 1px solid #00AEEF;
+  border-radius: 5px;
+  font-size: 30px;
+  padding: 10px 20px;
+  font-weight: 600;
+  color: #000;
+  cursor: pointer;
+}
+
+.chat-btn i {
+    font-size: 50px;
+  margin-right: 8px;
+  color: #00AEEF;
+}
+
+/* Support Options */
+.support-options {
+  background: #C7F2FF;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  text-align: center;
+  padding: 40px 20px;
+  gap: 30px;
+}
+
+.support-card {
+  flex: 1;
+  min-width: 220px;
+  max-width: 300px;
+}
+
+.support-card i {
+  font-size: 80px;
+  color: #00AEEF;
+  margin-bottom: 10px;
+}
+
+.support-card h3 {
+    font-size: 30px;
+  font-weight: 600;
+}
+
+.support-card p {
+    font-size: 20px;
+  color: #333;
+}
+/* Subscribe Section */
+.subscribe {
+  background: #7be6e0;
+  text-align: center;
+  padding: 2rem;
+}
+
+.subscribe input {
+  padding: 0.5rem;
+  width: 20%;
+  margin-top: 0.5rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 20px;
+}
+
+.subscribe button {
+  font-size: 20px;
+  margin-top: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: #1bc3e0;
+  color: white;
+  border: none;
+  border-radius: 8px;
+}
+
+/* Footer Section */
+.footer {
+  background: #88e2e9;
+  color: white;
+  padding: 1rem;
+  }
+
+.footer-top {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: left;
+}
+
+.logo h3 {
+  background-color: rgb(43, 189, 226);
+  color:white;
+  border-radius: 20px;
+  padding:20px;
+  margin: 0;
+  font-size: 2.5rem;
+  text-align: left;
+  align-items: left;
+}
+.logo p{
+    font-size: 30px;
+  color:black;
+}
+
+.logo span {
+  color: #0d0d0e;
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.column h4 {
+  font-size: 30px;
+  color: black;
+  margin-bottom: 0.5rem;
+}
+
+.column p {
+  color: black;
+  margin: 0.3rem 0;
+  font-size: 20px;
+}
+
+.footer-bottom {
+  color:black;
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+</style>
+</head>
+<body>
+      <!-- Header -->
+  <header class="header">
+    <div class="logo">Electro<span>Mart</span><img src="icons.jpeg" alt="image" width="30"></div>
+    <div class="search-bar">
+      <input type="text" placeholder="Search">
+      <button><i class="fa fa-search"></i></button>
+    </div>
+    <div class="header-icons">
+      <i class="fa fa-shopping-cart"></i>
+      <i class="fa fa-bell"></i>
+      <div class="profile"></div>
+      <span>24/7 <i class="fa fa-headphones"></i></span>
+    </div>
+  </header>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="E-home.html" class="active">Home</a>
+    <a href="#">Blogs</a>
+    <a href="#">Categories</a>
+    <a href="#" class="active">Support</a>
+  </nav>
+
+      <!-- Customer Support Section -->
+  <section class="support-header">
+    <h2>24/7 <span>Customer Support</span> <i class="fa fa-question-circle"></i></h2>
+  </section>
+<br>
+<br>
+<br>
+<br>
+<br><br>
+<br>
+<br>
+<br>
+<br>
+
+
+
+
+<br>
+  <!-- Chat Button -->
+  <section class="chat-section">
+    <button class="chat-btn"><i class="fa fa-comments"></i> Chat with us</button>
+  </section>
+
+  <!-- Support Options -->
+  <section class="support-options">
+    <div class="support-card">
+      <i class="fa fa-box-open"></i>
+      <h3>Return & Refunds</h3>
+      <p>Request a return and view the Refund policy</p>
+    </div>
+    <div class="support-card">
+      <i class="fa fa-truck"></i>
+      <h3>Track order</h3>
+      <p>Track your order status in real time</p>
+    </div>
+    <div class="support-card">
+      <i class="fa fa-phone"></i>
+      <h3>Contact Us</h3>
+      <p>Get in touch with our customer support team</p>
+    </div>
+  </section>
+<section class="subscribe">
+    <h2>Subscribe</h2>
+    <br><br>
+    <p>Get the latest deals & updates straight to your inbox</p>
+      <br>
+    <input type="email" placeholder="Enter your email" />
+    <button>Subscribe</button>
+  </section>
+<br><br>
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="logo">
+        <h3>Electro<span>Mart</span><img src="icons.jpeg" alt="images" width="20">  </h3>
+        <p>Powering Your Life<br />One Gadget at a Time</p>
+      </div>
+      <div class="footer-columns">
+        <div class="column">
+          <h4>ABOUT US</h4>
+          <p>About Us</p>
+          <p>Our Services</p>
+          <p>Contact</p>
+          <p>Terms & Condition</p>
+        </div>
+        <div class="column">
+          <h4>CATEGORY</h4>
+          <p>Smartphone</p>
+          <p>Televisions</p>
+          <p>Laptops</p>
+          <p>Mobiles</p>
+        </div>
+        <div class="column">
+          <h4>CONTACT US</h4>
+          <p>Address - Any town, USA 12345</p>
+          <p>Email - info@example.com</p>
+          <p>Phone - (123) 456-7890</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 ElectroMart. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

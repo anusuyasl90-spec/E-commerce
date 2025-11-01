@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Home Page</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+          * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+/* Navbar */
+.navbar {
+  background: #6195a7;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+  flex-wrap: wrap;
+      background: #76ebf3;
+      text-align: center;
+}
+
+.logo {
+    color:rgb(236, 236, 240);
+  font-size: 3em;
+  font-weight: bold;
+}
+.logo span {
+  color: #0d0d0e;
+}
+.logo img{
+    background-color: #00bfff;
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  padding:20px;
+  gap: 10px;
+}
+.search-container input {
+  padding: 20px 22px;
+  border-radius: 30px;
+  border: none;
+  width: 680px;
+}
+.search-bar{
+  background-color: white;
+  font-size: 30px;
+  color: black;
+    flex:1;
+    padding:0.5rem;
+    margin-right:0.5rem;
+    border-radius: 10px;
+    border:black;
+}
+.search-container button {
+  border: black;
+  border-radius: 30%;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+
+.auth-buttons button {
+  border: none;
+  background: black;
+  color: white;
+  font-size: 20px;
+  margin-left: 20px;
+  padding: 15px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.signup {
+  background: white;
+  color: black;
+  border: 1px solid black;
+}
+/* Navigation Menu */
+.menu {
+  display: flex;
+  justify-content: center;
+  background:linear-gradient(to right, #8fdef8, #3290a5);
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+  width: 100%;
+
+}
+
+.menu a {
+  background-color: white;
+  text-decoration: none;
+  color: #000;
+  font-size: 25px;
+  padding: 15px 30px;
+  font-weight: bold;
+}
+
+.menu a.active {
+  transition: 3px solid #00bfff;
+}
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2e889c;
+  color: white;
+  padding: 50px 10%;
+  flex-wrap: wrap;
+}
+.hero-text {
+  max-width: 600px;
+}
+.hero-text h2 {
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.hero-text p{
+  font-size: 1.5em;
+}
+.hero-text .desc {
+  margin: 25px 20px;
+  font-size: 1.2em;
+  color: #e3f6f9;
+  font-weight: bold;
+}
+.buttons button {
+  margin: 8px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.shop {
+  background: #00c3ff;
+  font-size: 25px;
+  padding:40px;
+  color: white;
+}
+.explore {
+  background: rgb(17, 17, 17);
+  color: rgb(248, 243, 243);
+  font-size: 25px;
+}
+.hero-img img {
+  max-width: 800px;
+}
+
+/* Arrivals */
+.arrivals {
+  text-align: center;
+  padding: 40px 30px;
+  position:relative;
+
+}
+.image-slider {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+  
+}
+.slide.left img,
+.slide.right img {
+  width:100%;
+}
+
+.slider {
+  max-width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.slide-track {
+  display: flex;
+  width: calc(250px * 8); /* Adjust based on number of slides */
+  animation: scroll-left 5s linear infinite;
+}
+
+.slide {
+  width: 650px;
+  flex-shrink: 0;
+  margin-right: 10px;
+  opacity: 0.9;
+}
+
+.slide img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+@keyframes scroll-left {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+
+.caption {
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* Featured Products */
+.products {
+  max-height: 100%;
+  text-align: center;
+  padding: 40px 0;
+}
+.products h3{
+  font-size: 30px;
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 80px;
+  margin: 30px 10%;
+}
+.card {
+  background: #c7f1ff;
+  padding: 50px;
+  max-width: 100%;
+max-height: 80%;
+  border-radius: 10px;
+  text-align: center;
+  gap:20%;
+}
+.card img {
+  width: 100px;
+  margin-bottom: 10px;
+}
+.card h4 {
+  font-size: 30px;
+  margin: 10px 0 5px;
+}
+.stars {
+  color: black;
+  font-size: 2.2em;
+}
+.card p {
+  font-size: 30px;
+  font-weight: 800;
+}
+.card button {
+  font-size: 20px;
+  background: #00c3ff;
+  border: none;
+  color: white;
+  padding: 15px 25px;
+  margin-top: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.products-categories {
+  text-align: center;
+  padding: 40px 0;
+}
+.products-categories h3{
+  font-size: 30px;
+}
+.product-category {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 80px;
+  margin: 30px 10%;
+}
+.card1 {
+  background: #c7f1ff;
+  padding: 50px;
+  max-width: 100%;
+  max-height: 80%;
+  border-radius: 10px;
+  text-align: center;
+  gap:20%;
+}
+.card1 img {
+  width: 100px;
+  margin-bottom: 10px;
+}
+.card1 h4 {
+  font-size: 30px;
+  margin: 10px 0 5px;
+}
+.stars {
+  color: black;
+  font-size: 2.2em;
+}
+.card1 p {
+  font-size: 30px;
+  font-weight: 800;
+}
+.card1 button {
+  font-size: 20px;
+  background: #00c3ff;
+  border: none;
+  color: white;
+  padding: 15px 25px;
+  margin-top: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+body {
+  font-family: 'crimson';
+  margin: 0;
+  padding: 0;
+  background: #f1f6f7;
+  color: #333;
+}
+
+/* Why Choose Section */
+.why-choose {
+  font-size: 25px;
+  text-align: center;
+  padding: 1rem;
+  background: #fff;
+}
+
+.features {
+  background-color: #d7eff7;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.feature {
+  width: 300px;
+  font-size: 2rem;
+  line-height: 1.5;
+  font-weight: bold;
+}
+
+/* Reviews Section */
+.reviews {
+  background: #e0f7fa;
+  padding: 1rem;
+  text-align: center;
+}
+
+.review-cards {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.review-card {
+  background: #06cbe6;
+  color:white;
+  padding: 1rem;
+  border-radius: 10px;
+  width: 300px;
+  height:200px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.review-card img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+/* Subscribe Section */
+.subscribe {
+  background: #7be6e0;
+  text-align: center;
+  padding: 2rem;
+}
+
+.subscribe input {
+  padding: 0.5rem;
+  width: 20%;
+  margin-top: 0.5rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 20px;
+}
+
+.subscribe button {
+  font-size: 20px;
+  margin-top: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: #1bc3e0;
+  color: white;
+  border: none;
+  border-radius: 8px;
+}
+
+/* Footer Section */
+.footer {
+  background: #88e2e9;
+  color: white;
+  padding: 1rem;
+  }
+
+.footer-top {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: left;
+}
+
+.logo h3 {
+  background-color: rgb(43, 189, 226);
+  color:white;
+  border-radius: 20px;
+  padding:20px;
+  margin: 0;
+  font-size: 2.5rem;
+  text-align: left;
+  align-items: left;
+}
+.logo p{
+    font-size: 30px;
+  color:black;
+}
+
+.logo span {
+  color: #0d0d0e;
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.column h4 {
+  font-size: 30px;
+  color: black;
+  margin-bottom: 0.5rem;
+}
+
+.column p {
+  color: black;
+  margin: 0.3rem 0;
+  font-size: 20px;
+}
+
+.footer-bottom {
+  color:black;
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+
+
+
+    </style>
+</head>
+<body>
+        <!-- Header -->
+  <header class="navbar">
+    <div class="logo">Electro<span>Mart</span><img src="icons.jpeg" alt="image" width="30"></div>
+    <div class="search-container">
+      <input type="text" placeholder="Search">
+      <button><i class="fa fa-search"></i></button> 
+    <div class="auth-buttons">
+      <i class="fa fa-shopping-cart" style="font-size:36px"></i>
+<i class="fa fa-bell" style="font-size:36px"></i>
+<img src="image user profile 1.png" alt="images" width="60">
+<span class="support"><sub><strong>24/7</strong></sub><i class="fa fa-headphones"></i>   </span>
+</div>
+  </div>
+  </header>
+      <nav style="background-color: blue;" class="menu" >
+    <a href="E-commerce website.html" class="active">Home</a>
+    <a href="E-Blogs.html" >Blogs</a>
+    <a href="E-categories.html" class="next">Categories</a>
+    <a href="#">Support</a>
+  </nav>
+<!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Upgrade Your Tech Life</h2>
+      <p>Top Deals on Smartphones, Laptops, Smartwatches & More</p>
+      <p class="desc">
+        Discover the best deals on smartphones, laptops, smartwatches, and accessories — all in one place. 
+        Whether you're upgrading your work setup or staying ahead with the latest gadgets, ElectroMart 
+        has you covered with unbeatable prices and trusted brands.
+      </p>
+      <div class="buttons">
+        <button class="shop">Shop Now</button>
+        <button class="explore">Explore Now</button>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="Mobile combo set.png" alt="Gadgets" height="300">
+    </div>
+  </section>
+
+  <!-- Upcoming Arrivals -->
+  <section class="arrivals">
+    <h2>Electro Mart Upcoming Arrivals</h2>
+      <div class="image-slider">
+    <div class="slide left">
+      <img src="Frame 85.png" alt="Gaming Setup" />
+    </div>
+    <div class="slide">
+        <div class="slide-track">
+    <div class="slide"><img src="Frame 95.png" alt="Image 1" /></div>
+    <div class="slide"><img src="headset.png" alt="Image 2" /></div>
+    <div class="slide"><img src="Frame 85.png" alt="Image 3" /></div>
+    <div class="slide"><img src="Frame 89.png" alt="Image 4" /></div>
+    <!-- Repeat images for continuous loop -->
+  </div>
+  </div>
+    <div class="slide right">
+      <img src="headset.png" alt="Electronic Component" />
+    </div>
+  </div>
+ </section>
+
+  <!-- Featured Products -->
+  <section class="products">
+    <h3>Featured Products</h3>
+    <div class="product-grid">
+      <div class="card">
+        <img src="Iphone 2.png" alt="iPhone" >
+        <h4>iPhone</h4>
+        <div class="stars">★★★★★</div>
+        <p>$899</p>
+                      
+        <button>Add to cart</button>
+      </div>
+      <div class="card">
+        <img src="Iphone 2.png" alt="iPhone">
+        <h4>iPhone</h4>
+        <div class="stars">★★★★★</div>
+        <p>$899</p>
+        <button>Add to cart</button>
+      </div>
+      <div class="card">
+        <img src="Iphone 2.png" alt="iPhone">
+        <h4>iPhone</h4>
+        <div class="stars">★★★★★</div>
+        <p>$899</p>
+        <button>Add to cart</button>
+      </div>
+
+      <div class="card">
+        <img src="Smart Watch.png" alt="Apple Watch">
+        <h4>Apple Watch</h4>
+        <div class="stars">★★★★★</div>
+        <p>$899</p>
+        <button>Add to cart</button>
+      </div>
+      <div class="card">
+        <img src="Smart Watch.png" alt="Apple Watch">
+        <h4>Apple Watch</h4>
+        <div class="stars">★★★★★</div>
+        <p>$899</p>
+        <button>Add to cart</button>
+      </div>
+      <div class="card">
+        <img src="Smart Watch.png" alt="Apple Watch">
+        <h4>Apple Watch</h4>
+        <div class="stars">★★★★★</div>
+        <p>$899</p>
+        <button>Add to cart</button>
+      </div>
+    </div>
+  </section>
+  <!-- Product Categories -->
+  <section class="products-categories">
+    <h3>Product Categories</h3>
+    <div class="product-category">
+      <div class="card1">
+        <img src="Iphone 1.png" alt="Smart Phone">
+        <h4>Smart Phone</h4>
+        <div class="stars">★★★★★</div>
+        <p>$899</p>
+        <button>Add to cart</button>
+      </div>
+      <div class="card1">
+        <img src="Laptob.png" alt="Macbook" width="100%" padding="80px">
+        <h4>Macbook</h4>
+        <div class="stars">★★★★★</div>
+        <p>$899</p>
+                <br><br>
+
+        <button>Add to cart</button>
+      </div>
+      <div class="card1">
+        <img src="Accessories.png" alt="Accessories" width="100%" padding="20px">
+        <h4>Accessories</h4>
+        <div class="stars">★★★★★</div>
+        <p>$899</p>
+        <br><br><br><br>
+        <button>Add to cart</button>
+      </div>
+
+      <div class="card1">
+        <img src="Smart Watch.png" alt="Apple Watch">
+        <h4>Apple Watch</h4>
+        <div class="stars">★★★★★</div>
+        <p>$899</p>
+        <button>Add to cart</button>
+      </div>
+      <div class="card1">
+        <img src="Iphone 2.png" alt="Iphone">
+        <h4>Iphone</h4>
+        <div class="stars">★★★★★</div>
+        <p>$899</p>
+        <button>Add to cart</button>
+      </div>
+      <div class="card1">
+        <img src="Mobile combo set.png" alt="Combo sets" width="400">
+        <h4>Combo sets</h4>
+        <div class="stars">★★★★★</div>
+        <p>$899</p>
+                <br><br><br><br>
+
+        <button>Add to cart</button>
+      </div>
+    </div>
+  </section>
+  <section class="why-choose">
+    <h2>Why Choose ElectroMart?</h2>
+    <div class="features">
+      <div class="feature"><img src="tech.png" alt="images1" width="100">   <br />Latest Tech</div>
+      <div class="feature"><img src="fast delivery.jpg" alt="images" width="100"> <br />Fast & Free Delivery</div>
+      <div class="feature"><img src="easy return.png" alt="images3" width="150"><br />Easy Returns</div>
+      <div class="feature"><img src="secure.png" alt="images4" width="100"><br />Secure Checkout</div>
+    </div>
+  </section>
+
+  <section class="reviews">
+    <h2>Customer Reviews</h2>
+    <div class="review-cards">
+      <div class="review-card">
+        <img src="profile2.png" alt="Avatar" />
+        <h4>Aman P.</h4>
+                <div class="stars">★★★★★</div>
+        <p>Fast shipping and excellent product.</p>
+      </div>
+      <div class="review-card">
+        <img src="profile2.png" alt="Avatar" />
+        <h4>Aman P.</h4>
+                <div class="stars">★★★★★</div>
+        <p>Fast shipping and excellent product.</p>
+      </div>
+      <div class="review-card">
+        <img src="profile2.png" alt="Avatar" />
+        <h4>Aman P.</h4>
+                <div class="stars">★★★★★</div>
+        <p>Fast shipping and excellent product.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="subscribe">
+    <h2>Subscribe</h2>
+    <br><br>
+    <p>Get the latest deals & updates straight to your inbox</p>
+      <br>
+    <input type="email" placeholder="Enter your email" />
+    <button>Subscribe</button>
+  </section>
+<br><br>
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="logo">
+        <h3>Electro<span>Mart</span><img src="icons.jpeg" alt="images" width="20">  </h3>
+        <p>Powering Your Life<br />One Gadget at a Time</p>
+      </div>
+      <div class="footer-columns">
+        <div class="column">
+          <h4>ABOUT US</h4>
+          <p>About Us</p>
+          <p>Our Services</p>
+          <p>Contact</p>
+          <p>Terms & Condition</p>
+        </div>
+        <div class="column">
+          <h4>CATEGORY</h4>
+          <p>Smartphone</p>
+          <p>Televisions</p>
+          <p>Laptops</p>
+          <p>Mobiles</p>
+        </div>
+        <div class="column">
+          <h4>CONTACT US</h4>
+          <p>Address - Any town, USA 12345</p>
+          <p>Email - info@example.com</p>
+          <p>Phone - (123) 456-7890</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 ElectroMart. All rights reserved.</p>
+    </div>
+  </footer>
+<a href="E-commerce website.html">First Page</a>
+    
+</body>
+</html>

@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Cart Page</title>
+    <style>
+          * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+       }
+
+/* Navbar */
+.navbar {
+  background: #6195a7;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+  flex-wrap: wrap;
+      background: #76ebf3;
+      text-align: center;
+}
+
+.logo {
+    color:blue;
+  font-size: 2em;
+  font-weight: 800;
+}
+.logo span {
+  color: #0d0d0e;
+}
+.logo img{
+    background-color: #00bfff;
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  padding:20px;
+  gap: 10px;
+}
+.search-container input {
+  padding: 20px 22px;
+  border-radius: 20px;
+  border: none;
+  width: 580px;
+}
+.search-bar{
+  background-color: white;
+    flex:1;
+    padding:0.5rem;
+    margin-right:0.5rem;
+    border-radius: 5px;
+    border:none;
+}
+.search-container button {
+  
+  border: none;
+  border-radius: 50%;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+
+.auth-buttons button {
+  border: none;
+  background: black;
+  color: white;
+  font-size: 20px;
+  margin-left: 20px;
+  padding: 15px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.signup {
+  background: white;
+  color: black;
+  border: 1px solid black;
+}
+/* Navigation Menu */
+.menu {
+  display: flex;
+  justify-content: center;
+  background:linear-gradient(to right, #8fdef8, #3290a5);
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+  width: 100%;
+
+}
+
+.menu a {
+  background-color: white;
+  text-decoration: none;
+  color: #000;
+  padding: 15px 30px;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.menu a.active {
+  transition: 3px solid #00bfff;
+}
+
+.product-page {
+  padding: 20px;
+}
+
+.product-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+}
+
+.product-image {
+    background-color: #76ebf3;
+  max-width: 800px;
+  border-radius: 10px;
+}
+
+.product-details {
+  max-width: 700px;
+}
+
+.product-details h1 {
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 28px;
+  color: #080808;
+  margin-bottom: 5px;
+}
+
+.rating {
+  font-size: 30px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.description {
+  font-size: 24px;
+  padding:70px;
+  gap:80%;
+  margin-bottom: 80px;
+
+}
+
+.buttons button {
+    font-size: 30px;
+  padding: 30px 40px;
+  margin-right: 10px;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.cart-btn {
+  background-color: #f3f6f8;
+  color: rgb(22, 21, 21);
+}
+
+.buy-btn {
+  background-color: black;
+  color: white;
+}
+
+.features {
+      margin-top: 40px;
+}
+.features .reviews{
+    display:flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+.features h2 {
+  font-size: 35px;
+  padding:10px;
+  margin-bottom: 30px;
+  gap:20px;
+}
+
+.features ul {
+    font-size:20px;
+    font-weight: 20px;
+  list-style: disc;
+  padding-left: 40px;
+}
+
+.reviews {
+    font-size: 25px;
+  margin-top: 40px;
+}
+
+.reviews h2 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.review-bars div {
+  margin-bottom: 10px;
+}
+
+progress {
+  width: 200px;
+  height: 10px;
+  vertical-align: middle;
+}
+
+.subscribe {
+  background: #7be6e0;
+  text-align: center;
+  padding: 2rem;
+}
+
+.subscribe input {
+  padding: 0.5rem;
+  width: 20%;
+  margin-top: 0.5rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 20px;
+}
+
+.subscribe button {
+  font-size: 20px;
+  margin-top: 0.5rem;
+  padding: 0.5rem 0.1rem;
+  background: #1bc3e0;
+  color: white;
+  border: none;
+  border-radius: 8px;
+}
+
+/* Footer Section */
+.footer {
+  background: #88e2e9;
+  color: white;
+  padding: 1rem;
+  }
+
+.footer-top {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: left;
+}
+
+.logo h3 {
+  background-color: rgb(44, 173, 233);
+  color:white;
+  border-radius: 20px;
+  padding:20px;
+  margin: 0;
+  font-size: 2.5rem;
+  text-align: left;
+  align-items: left;
+}
+.logo p{
+  color:black;
+}
+
+.logo span {
+  color: #0a0a0a;
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.column h4 {
+  font-size: 30px;
+  color: black;
+  margin-bottom: 0.5rem;
+}
+
+.column p {
+  color: black;
+  margin: 0.3rem 0;
+  font-size: 20px;
+}
+
+.footer-bottom {
+  color:black;
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+    </style>
+</head>
+<body>
+    <!-- Header -->
+  <header class="navbar">
+    <div class="logo">Electro<span>Mart</span><img src="icons.jpeg" alt="image" width="30"></div>
+    <div class="search-container">
+      <input type="text" placeholder="Search" class="search-bar"/> 
+    <div class="auth-buttons">
+      <button class="login">Login</button>
+      <button class="signup">Sign up</button>
+<i class="fa fa-shopping-cart" style="font-size:36px"></i>
+<i class="fa fa-bell" style="font-size:36px"></i>
+<span class="support"><sup><b>24/7</b></sup></span>
+</div>
+  </div>
+  </header>
+      <nav style="background-color: blue;" class="menu" >
+    <a href="#" class="active">Home</a>
+    <a href="#">Blogs</a>
+    <a href="#">Categories</a>
+    <a href="#">Support</a>
+  </nav>
+
+      <main class="product-page">
+    <div class="product-info">
+      <img src="Smart Watch.png" alt="SmartFit Pro Watch" class="product-image" />
+
+      <div class="product-details">
+        <h1>SmartFit Pro Watch</h1>
+                <p class="rating">★★★★★(4,200 reviews)</p>
+        <p class="price"><b>$899</b></p>
+        <p class="description">
+          Track, Connect, Secure. Stay ahead of your schedule with the SmartFit Pro Watch – a perfect fusion of style and functionality. Be in control of your time and health with a host of modern features designed to elevate your lifestyle.
+        </p>
+        <div class="buttons">
+          <button class="cart-btn">Add to cart</button>
+          <button class="buy-btn">Buy now</button>
+        </div>
+      </div>
+    </div>
+
+    <section class="features">
+      <h2>Product Details – SmartFit Pro Watch</h2>
+      <ul>
+        <li>Track heart rate, sleep quality, steps, and calories burned with precision sensors.</li><br><br>
+        <li>Stay connected with notifications, calls, and messages.</li><br><br>
+        <li>Enjoy up to 10 days on a single charge.</li>
+      </ul>
+    
+
+    <section class="reviews">
+      <h2>Customers Reviews</h2>
+      <div class="review-bars">
+        <div>⭐ 5 stars: <progress value="3800" max="4200"></progress> 4,500 reviews</div>
+        <div>⭐ 4 stars: <progress value="300" max="4200"></progress> 300 reviews</div>
+        <div>⭐ 3 stars: <progress value="60" max="4200"></progress> 60 reviews</div>
+        <div>⭐ 2 stars: <progress value="20" max="4200"></progress> 20 reviews</div>
+        <div>⭐ 1 star: <progress value="20" max="4200"></progress> 20 reviews</div>
+      </div>
+    </section>
+    </section>
+  </main>
+
+  <section class="subscribe">
+    <h2>Subscribe</h2>
+    <br><br>
+    <p>Get the latest deals & updates straight to your inbox</p>
+      <br>
+    <input type="email" placeholder="Enter your email" />
+    <button>Subscribe</button>
+  </section>
+<br><br>
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="logo">
+        <h3>Electro<span>Mart</span><img src="icons.jpeg" alt="images" width="20">  </h3>
+        <p>Powering Your Life<br />One Gadget at a Time</p>
+      </div>
+      <div class="footer-columns">
+        <div class="column">
+          <h4>ABOUT US</h4>
+          <p>About Us</p>
+          <p>Our Services</p>
+          <p>Contact</p>
+          <p>Terms & Condition</p>
+        </div>
+        <div class="column">
+          <h4>CATEGORY</h4>
+          <p>Smartphone</p>
+          <p>Televisions</p>
+          <p>Laptops</p>
+          <p>Mobiles</p>
+        </div>
+        <div class="column">
+          <h4>CONTACT US</h4>
+          <p>Address - Any town, USA 12345</p>
+          <p>Email - info@example.com</p>
+          <p>Phone - (123) 456-7890</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 ElectroMart. All rights reserved.</p>
+    </div>
+  </footer>
+<a href="E-Blogs.html" class="next">Next</a>
+
+
+</body>
+</html>

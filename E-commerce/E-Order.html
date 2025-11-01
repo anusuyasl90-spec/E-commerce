@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Order Placed</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+          * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+/* Navbar */
+.navbar {
+  background: #6195a7;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+  flex-wrap: wrap;
+      background: #76ebf3;
+      text-align: center;
+}
+
+.logo {
+    color:rgb(236, 236, 240);
+  font-size: 3em;
+  font-weight: bold;
+}
+.logo span {
+  color: #0d0d0e;
+}
+.logo img{
+    background-color: #00bfff;
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  padding:20px;
+  gap: 10px;
+}
+.search-container input {
+  padding: 20px 22px;
+  border-radius: 30px;
+  border: none;
+  width: 680px;
+}
+.search-bar{
+  background-color: white;
+  font-size: 30px;
+  color: black;
+    flex:1;
+    padding:0.5rem;
+    margin-right:0.5rem;
+    border-radius: 10px;
+    border:black;
+}
+.search-container button {
+  border: black;
+  border-radius: 30%;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+
+.auth-buttons button {
+  border: none;
+  background: black;
+  color: white;
+  font-size: 20px;
+  margin-left: 20px;
+  padding: 15px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.signup {
+  background: white;
+  color: black;
+  border: 1px solid black;
+}
+/* Navigation Menu */
+.menu {
+  display: flex;
+  justify-content: center;
+  background:linear-gradient(to right, #8fdef8, #3290a5);
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+  width: 100%;
+
+}
+
+.menu a {
+  background-color: white;
+  text-decoration: none;
+  color: #000;
+  font-size: 25px;
+  padding: 15px 30px;
+  font-weight: bold;
+}
+
+.menu a.active {
+  transition: 3px solid #00bfff;
+}
+.order-section{
+    text-align: center;
+    padding:60px 20px;
+}
+.order-box{
+    padding: 20px;
+}
+.order-box h2{
+    font-size: 30px;
+
+}
+.order-box p{
+    font-size: 25px;
+}
+.checkmark{
+    background:#00c9FF ;
+    color: white;
+    width:70px;
+    height:70px;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+.shop-btn{
+    background: #00c9ff;
+    color:white;
+    border:none;
+    font-size: 30px;
+    padding:10px 25px;
+    border-radius: 5px;
+    cursor:pointer;
+    margin-top:20px;
+    font-weight: 600;
+}
+/* Subscribe Section */
+.subscribe {
+  background: #7be6e0;
+  text-align: center;
+  padding: 2rem;
+}
+
+.subscribe input {
+  padding: 0.5rem;
+  width: 20%;
+  margin-top: 0.5rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 20px;
+}
+
+.subscribe button {
+  font-size: 20px;
+  margin-top: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: #1bc3e0;
+  color: white;
+  border: none;
+  border-radius: 8px;
+}
+
+/* Footer Section */
+.footer {
+  background: #88e2e9;
+  color: white;
+  padding: 1rem;
+  }
+
+.footer-top {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: left;
+}
+
+.logo h3 {
+  background-color: rgb(43, 189, 226);
+  color:white;
+  border-radius: 20px;
+  padding:20px;
+  margin: 0;
+  font-size: 2.5rem;
+  text-align: left;
+  align-items: left;
+}
+.logo p{
+    font-size: 30px;
+  color:black;
+}
+
+.logo span {
+  color: #0d0d0e;
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.column h4 {
+  font-size: 30px;
+  color: black;
+  margin-bottom: 0.5rem;
+}
+
+.column p {
+  color: black;
+  margin: 0.3rem 0;
+  font-size: 20px;
+}
+
+.footer-bottom {
+  color:black;
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+</style>
+</head>
+<body>
+      <!-- Header -->
+  <header class="navbar">
+    <div class="logo">Electro<span>Mart</span><img src="icons.jpeg" alt="image" width="30"></div>
+    <div class="search-container">
+      <input type="text" placeholder="Search" class="search-bar"/> 
+    <div class="auth-buttons">
+      <i class="fa fa-shopping-cart" style="font-size:36px"></i>
+<i class="fa fa-bell" style="font-size:36px"></i>
+<img src="image user profile 1.png" alt="images" width="60">
+<span class="support"><sub><strong>24/7</strong></sub><i class="fa fa-headphones"></i> </span>
+</div>
+  </div>
+  </header>
+      <nav style="background-color: blue;" class="menu" >
+    <a href="E-home.html" class="active">Home</a>
+    <a href="#" class="hover:blue">Blogs</a>
+    <a href="#">Categories</a>
+    <a href="#">Support</a>
+  </nav>
+  <section class="order-section">
+    <div class="order-box">
+        <div class="checkmark">&#10003;</div>
+        <h2>Order Placed</h2><br><br>
+        <p>Your order has been placed successfully</p><br><br>
+        <p><strong>Order #12345</strong>has been confirmed.</p><br><br>
+        <p><b>You will receive a confirmation email shortly</b></p><br><br>
+        <button class="shop-btn">Continue Shopping</button>
+    </div>
+  </section>
+  <section class="subscribe">
+    <h2>Subscribe</h2>
+    <br><br>
+    <p>Get the latest deals & updates straight to your inbox</p>
+      <br>
+    <input type="email" placeholder="Enter your email" />
+    <button>Subscribe</button>
+  </section>
+<br><br>
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="logo">
+        <h3>Electro<span>Mart</span><img src="icons.jpeg" alt="images" width="20">  </h3>
+        <p>Powering Your Life<br />One Gadget at a Time</p>
+      </div>
+      <div class="footer-columns">
+        <div class="column">
+          <h4>ABOUT US</h4>
+          <p>About Us</p>
+          <p>Our Services</p>
+          <p>Contact</p>
+          <p>Terms & Condition</p>
+        </div>
+        <div class="column">
+          <h4>CATEGORY</h4>
+          <p>Smartphone</p>
+          <p>Televisions</p>
+          <p>Laptops</p>
+          <p>Mobiles</p>
+        </div>
+        <div class="column">
+          <h4>CONTACT US</h4>
+          <p>Address - Any town, USA 12345</p>
+          <p>Email - info@example.com</p>
+          <p>Phone - (123) 456-7890</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 ElectroMart. All rights reserved.</p>
+    </div>
+  </footer>
+
+
+    
+</body>
+</html>

@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Blogs Page</title>
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+          * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9f9f9;
+  display:flex;
+  flex-direction: column;
+  justify-content: space-between;  
+  
+}
+
+/* Navbar */
+.navbar {
+  background: #6195a7;
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+      background: #76ebf3;
+      text-align: center;
+}
+
+.logo {
+    color:rgb(236, 236, 240);
+  font-size: 3em;
+  font-weight: bold;
+}
+.logo span {
+  color: #0d0d0e;
+}
+.logo img{
+    background-color: #00bfff;
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  padding:20px;
+  gap: 10px;
+}
+.search-container input {
+  padding: 20px 22px;
+  border-radius: 30px;
+  border: none;
+  width: 680px;
+}
+.search-bar{
+  background-color: white;
+  font-size: 20px;
+  color: black;
+    flex:1;
+    padding:0.5rem;
+    margin-right:0.5rem;
+    border-radius: 10px;
+    border:black;
+}
+.search-container button {
+  border: black;
+  border-radius: 30%;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+
+.auth-buttons button {
+  border: none;
+  background: black;
+  color: white;
+  font-size: 20px;
+  margin-left: 20px;
+  padding: 15px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.signup {
+  background: white;
+  color: black;
+  border: 1px solid black;
+}
+/* Navigation Menu */
+.menu {
+  display: flex;
+  justify-content: center;
+  background:linear-gradient(to right, #8fdef8, #3290a5);
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+  width: 100%;
+
+}
+
+.menu a {
+  background-color: white;
+  text-decoration: none;
+  color: #000;
+  font-size: 20px;
+  padding: 15px 30px;
+  font-weight: bold;
+}
+
+.menu a.active {
+  transition: 3px solid #00bfff;
+}
+.content {
+    display: flex;
+      padding: 20px;
+}
+
+.sidebar {
+  width: 25%;
+  padding-right: 20px;
+}
+
+.sidebar h3 {
+  margin-bottom: 20px;
+  font-size:25px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin-bottom: 20px;
+  font-size: 1.1em;
+}
+
+.blog-section {
+  width: 75%;
+}
+
+.blog-section h2 {
+  margin-bottom: 30px;
+}
+.blog-section h4{
+    font-size: 25px;
+}
+.blog-section img{
+  background-color: #76ebf3;
+  border-radius: 10px;
+}
+
+.blog-card {
+  background-color: white;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.blog-card1{
+    display: flex;
+}
+/* Subscribe Section */
+.subscribe {
+  background: #7be6e0;
+  text-align: center;
+  padding: 1rem;
+  width:100%;
+}
+
+.subscribe input {
+  padding: 0.5rem;
+  width: 20%;
+  margin-top: 0.5rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 20px;
+}
+
+.subscribe button {
+  font-size: 20px;
+  margin-top: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: #1bc3e0;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  width:150px;
+}
+
+/* Footer Section */
+.footer {
+  background: #88e2e9;
+  color: white;
+  padding: 1rem;
+  }
+.footer-top {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+
+.logo h3 {
+  background-color: rgb(44, 173, 233);
+  color:white;
+  border-radius: 20px;
+  padding:20px;
+  margin: 0;
+  font-size: 2.5rem;
+  text-align: left;
+  align-items: left;
+
+  }
+.logo p{
+    font-size: 30px;
+  color:black;
+}
+
+.logo span {
+  color: #0a0a0a;
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.column h4 {
+  font-size: 30px;
+  color: black;
+  margin-bottom: 0.5rem;
+}
+
+.column p {
+  color: black;
+  margin: 0.3rem 0;
+  font-size: 20px;
+}
+
+.footer-bottom {
+  color:black;
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+    </style>
+</head>
+<body>
+      <!-- Header -->
+  <header class="navbar">
+    <div class="logo">Electro<span>Mart</span><img src="icons.jpeg" alt="image" width="30"></div>
+    <div class="search-container">
+      <input type="text" placeholder="Search" class="search-bar"/> 
+    <div class="auth-buttons">
+      <a href="E-cart1.html">  <i class="fa fa-shopping-cart" style="font-size:36px"></i></a>
+<i class="fa fa-bell" style="font-size:36px"></i>
+<img src="image user profile 1.png" alt="images" width="60">
+<span class="support"><sub><strong>24/7</strong></sub></span>
+</div>
+  </div>
+  </header>
+      <nav style="background-color: blue;" class="menu" >
+    <a href="E-home.html" class="active">Home</a>
+    <a href="#">Blogs</a>
+    <a href="#">Categories</a>
+    <a href="#">Support</a>
+  </nav>
+    <main class="content">
+    <aside class="sidebar">
+        <div>
+      <h3>Popular Posts</h3>
+      <ul>
+        <li>Upcoming Flagship Phones.</li>
+        <li>How to Extend Your Laptop's Battery Life</li>
+        <li>Smart Home Devices Worth Investing In</li>
+      </ul>
+</div><br><br><br>
+
+<div>
+      <h3>Categories</h3>
+      <ul>
+        <li>Smartphones</li>
+        <li>Laptops</li>
+        <li>Wearables</li>
+      </ul>
+      </div>
+    </aside>
+    
+    <section class="blog-section">
+      <h2>Blog Cards</h2>
+            <img src="Mobile combo set.png" alt="images" width="500">
+      <div class="blog-card">
+        <h4>[Category] Laptop</h4>
+        <h3>Laptop Buying Guide: Key Features to Consider</h3>
+        <p>From processor to battery - here's what matters.</p>
+      
+      <aside class="blog-card" placeholder="left">
+        <h4>[Category] Gaming</h4>
+        <h3>Title:Exploring the Latest Gaming Consoles</h3>
+        <p>Snippet:PS5 vs Xbox vs Switch</p>
+      </aside>
+      </div>
+    </section>
+    </main>
+      
+    <section class="subscribe">
+    <h2>Subscribe</h2>
+    <p>Get the latest deals & updates straight to your inbox</p>
+    <input type="email" placeholder="Enter your email" /><button>Subscribe</button>
+    
+  </section>
+<br><br>
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="logo">
+        <h3>Electro<span>Mart</span><img src="icons.jpeg" alt="images" width="20">  </h3>
+        <p>Powering Your Life<br />One Gadget at a Time</p>
+      </div>
+      <div class="footer-columns">
+        <div class="column">
+          <h4>ABOUT US</h4>
+          <p>About Us</p>
+          <p>Our Services</p>
+          <p>Contact</p>
+          <p>Terms & Condition</p>
+        </div>
+        <div class="column">
+          <h4>CATEGORY</h4>
+          <p>Smartphone</p>
+          <p>Televisions</p>
+          <p>Laptops</p>
+          <p>Mobiles</p>
+        </div>
+        <div class="column">
+          <h4>CONTACT US</h4>
+          <p>Address - Any town, USA 12345</p>
+          <p>Email - info@example.com</p>
+          <p>Phone - (123) 456-7890</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 ElectroMart. All rights reserved.</p>
+    </div>
+  </footer>
+<a href="E-Cart.html">Next</a>
+</body>
+</html>
